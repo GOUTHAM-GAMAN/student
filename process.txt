@@ -1,4 +1,8 @@
 student record module
 goutham gaman-bt24cse104
 vinay-bt24cse033
+<<<<<<< HEAD
 this is from master branch
+=======
+siddu-bt24cse114
+>>>>>>> feature-1
